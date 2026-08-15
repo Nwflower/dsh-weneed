@@ -1,0 +1,45 @@
+{
+  "name": "dsh-weneed",
+  "version": "0.1.0",
+  "description": "We Need 模式包装（DeepSeek Harness 插件）：把「we need to ...」思维链引导规范（源自 scp3500/oh-we-need，MIT）做成 DSH 原生能力 —— weneed 工具（会话内一键注入）/ /weneed 命令 / WeNeed agent-preset（新会话常驻）",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./spec.mjs": "./spec.mjs",
+    "./preset/agent.cordis.yml": "./preset/agent.cordis.yml",
+    "./preset/preset.yml": "./preset/preset.yml",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "spec.mjs",
+    "preset",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "host-plugin",
+    "we-need",
+    "weneed",
+    "chain-of-thought",
+    "thinking-style",
+    "prompt-mode",
+    "agent-preset",
+    "deepseek-v4"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+# dsh-weneed bundle 声明：insert 到宿主组合的 dsh-weneed 插件行。
+# 可选 config（部署时按需覆盖，缺省见 README「Configuration/配置」）：
+#   - id: dsh-weneed
+#     name: dsh-weneed
+#     config:
+#       autoEnable: false   # true = 每个新会话自动注入 we need 段
+- insert:
+    - id: dsh-weneed
+      name: dsh-weneed

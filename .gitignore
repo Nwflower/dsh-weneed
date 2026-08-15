@@ -1,0 +1,8 @@
+node_modules/
+lib/
+src/
+scripts/
+tsconfig.json
+tsdown.config.ts
+*.tsbuildinfo
+*.tgz
